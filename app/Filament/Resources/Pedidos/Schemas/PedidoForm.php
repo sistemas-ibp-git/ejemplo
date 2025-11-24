@@ -19,8 +19,7 @@ class PedidoForm
                     ->required(),
                 DatePicker::make('fecha')
                     ->required(),
-                TextInput::make('total')
-                    ->required(),
+                TextInput::make('total'),
                 Select::make('estatus')
                     ->options([
                         'Pendiente' => 'Pendiente',
